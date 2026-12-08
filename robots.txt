@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yaserzarifi.github.io/Dropzone/sitemap.xml
