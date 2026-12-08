@@ -8,7 +8,7 @@ The `Deploy website` workflow builds the static site from `main` and publishes i
 
 ## Google Search Console
 
-The canonical URL, crawlable `robots.txt`, and `sitemap.xml` are prepared for the GitHub Pages project URL. To verify ownership:
+The canonical URL, crawlable `robots.txt`, and `sitemap.xml` are prepared for the GitHub Pages project URL. The page explains recursive scanning and preserving the parent folders of extracted files. To verify ownership:
 
 1. Add the URL-prefix property `https://yaserzarifi.github.io/Dropzone/` in Google Search Console.
 2. Select HTML tag verification. Add Google's exact `google-site-verification` meta tag to `index.html` inside `<head>`.
